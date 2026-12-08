@@ -1,4 +1,5 @@
-# Combate GitHub Pages Site
+# Combate GitHub Pages Site (Discontinued)
+
 
 A simple, static website showcasing projects and personal pages, designed to be hosted on GitHub Pages. The site features a homepage carousel, an About page, a Contact page, a custom 404 page, and two project sub-sites.
 
